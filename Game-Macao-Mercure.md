@@ -38,7 +38,7 @@ Możliwości:
 
 - `type` - typ akcji, przyjmuje 6 możliwych wartości "Draw", "Stop", "Request", "Color change", "Nothing", "Draw previous"
 Od tego zależy jaka akcja jest przeprowadzona
-- 'content` - ilość kart/rodzaj karty, zależy od typu, dla "Draw" będzie to ilość kart do pociągnięcia, dla "Stop" ilość kolejek do stania, dla "Request" będzie to wartość karty do żadania, "Color change" to kolor do żadania, "Nothing" to nic nie będzie, a "Draw previous" jest dla króla pik
+- `content` - ilość kart/rodzaj karty, zależy od typu, dla "Draw" będzie to ilość kart do pociągnięcia, dla "Stop" ilość kolejek do stania, dla "Request" będzie to wartość karty do żadania, "Color change" to kolor do żadania, "Nothing" to nic nie będzie, a "Draw previous" jest dla króla pik
 - `text` - komunikat który można wyświetlić userowi
 - `target` - gracz którego to dotyczy
 
