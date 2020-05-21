@@ -10,6 +10,7 @@ Możliwości:
 `turn` => aktualny gracz]
 
 - Na zagranie kart:
+
 `play`:[
 `action` => zagrana akcja (opiszę to niżej),
 `isEnd` => czy jest koniec gry
