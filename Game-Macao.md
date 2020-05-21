@@ -19,3 +19,11 @@ Wykorzystywane do pobrania kart przy żądaniu oraz do pobierania 1 karty przy b
 Potrzebuje: `cardsNumber` -> ilość kart do pobrania
 
 Dostajesz: `cards` -> tablica kart które dostały pobrane, jako aliasy
+
+## /room/{id}/nextPlayer
+
+Wywoływane jeśli karta dobrana przez usera nie pasuje do rzucenia
+
+Potrzebuje: nic
+
+Dostajesz: też nic, bo idzie na mercure
