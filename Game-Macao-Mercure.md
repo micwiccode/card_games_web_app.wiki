@@ -27,7 +27,7 @@ Możliwości:
 - Na następnego usera:
 
 `next`:[
-'userId` => id następnego usera,
+`userId` => id następnego usera,
 `username` => username
 ]
 
