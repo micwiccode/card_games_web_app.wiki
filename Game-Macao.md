@@ -20,7 +20,7 @@ Potrzebuje: `cardsNumber` -> ilość kart do pobrania
 
 Dostajesz: `cards` -> tablica kart które dostały pobrane, jako aliasy
 
-## /room/{id}/nextPlayer
+## /room/{id}/nextUser
 
 Wywoływane jeśli karta dobrana przez usera nie pasuje do rzucenia
 
